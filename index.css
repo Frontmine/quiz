@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    color: #333;
+}
+
+.windmill-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.windmill {
+    width: 60px;
+    height: 60px;
+    position: relative;
+}
+
+.blade {
+    position: absolute;
+    width: 25px;
+    height: 8px;
+    background: #fff;
+    border-radius: 4px;
+    transform-origin: 25px 4px;
+    animation: spin 3s linear infinite;
+}
+
+.blade1 { transform: rotate(0deg); }
+.blade2 { transform: rotate(90deg); }
+.blade3 { transform: rotate(180deg); }
+.blade4 { transform: rotate(270deg); }
+
+.center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 12px;
+    height: 12px;
+    background: #fff;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    text-align: center;
+    color: white;
+    margin-bottom: 40px;
+    padding: 40px 0;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn:hover {
+    background: #ff5252;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.course-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    flex: 1;
+    margin-bottom: 40px;
+}
+
+.course-card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.course-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.5s;
+}
+
+.course-card:hover::before {
+    left: 100%;
+}
+
+.course-card:hover {
+    transform: translateY(-20px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.course-card h2 {
+    color: #667eea;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.course-card p {
+    color: #666;
+    font-size: 1rem;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    padding: 20px 0;
+    opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    header p {
+        font-size: 1rem;
+    }
+
+    .course-list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .course-card {
+        padding: 20px;
+    }
+
+    .windmill-container {
+        top: 10px;
+        right: 10px;
+    }
+
+    .windmill {
+        width: 40px;
+        height: 40px;
+    }
+
+    .blade {
+        width: 18px;
+        height: 6px;
+        transform-origin: 18px 3px;
+    }
+
+    .center {
+        width: 8px;
+        height: 8px;
+    }
+}
+ .front-btn {
+      margin-top: 40px;
+      text-align: center;
+    }
+
+    .front-btn a {
+      padding: 12px 20px;
+      background-color: #7da18a;
+      color: rgba(255, 255, 255, 0.932);
+      border-radius: 8px;
+      text-decoration: solid;
+      font-size: large;
+      font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    }
+
+    .front-btn a:hover {
+      background-color: #02070a;
+    }

@@ -1,0 +1,40 @@
+```html
+   <!DOCTYPE html>
+   <html lang="en">
+   <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Quiz</title>
+     <link rel="stylesheet" href="styles.css">
+     <script src="https://checkout.flutterwave.com/v3.js"></script>
+     <script src="pay.js"></script>
+     <script src="quiz.js"></script>
+   </head>
+   <body>
+     <header>
+       <a href="indexx.html">🏠 Home</a>
+       <h1>Welcome Scholar</h1>
+     </header>
+
+     <div id="loading">Loading...</div>
+
+     <div id="quiz-container" class="hidden">
+       <div id="questions"></div>
+       <button id="submit-btn" onclick="submitQuiz()">Submit Quiz</button>
+     </div>
+
+        <div id="results" class="hidden">
+       <p id="score">You got 0 correct and 0 incorrect</p>
+       <ul id="incorrect-list"></ul>
+       <p id="comment"></p>
+       <button onclick="continueQuiz()">Continue</button>
+       <button onclick="retryQuiz()">Retry Quiz</button>
+       <a href="indexx.html">Back to Courses</a>
+     </div>
+
+     <footer>
+       <p>© <span id="year">2025</span> Your Learning Platform</p>
+     </footer>
+   </body>
+   </html>
+   ```

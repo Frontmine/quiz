@@ -1,0 +1,60 @@
+```html
+   <!DOCTYPE html>
+   <html lang="en">
+   <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Past Questions Portal</title>
+     <link rel="stylesheet" href="styles.css">
+     <script>
+       function setShuffledMode() {
+         localStorage.setItem("selectedCourse", "shuffled");
+         localStorage.setItem("isShuffled", "true");
+       }
+     </script>
+   </head>
+   <body>
+     <div class="container">
+       <h1>Questions Portal</h1>
+       <p>Select a course to begin your practice</p>
+       <a href="quiz.html" onclick="setShuffledMode()">Shuffled Mode (All Courses)</a>
+       <div id="coursesList">
+         <div class="card course-card">
+           <div class="title">Anatomy & Physiology</div>
+           <div class="actions">
+             <a class="btn btn-dynamic" href="quiz.html" onclick="localStorage.setItem('selectedCourse', 'Anatomy & Physiology'); localStorage.removeItem('isShuffled')">Start</a>
+           </div>
+         </div>
+         <div class="card course-card">
+           <div class="title">Human Nutrition</div>
+           <div class="actions">
+             <a class="btn btn-dynamic" href="quiz.html" onclick="localStorage.setItem('selectedCourse', 'Human Nutrition'); localStorage.removeItem('isShuffled')">Start</a>
+           </div>
+         </div>
+         <div class="card course-card">
+           <div class="title">Medical Sociology</div>
+           <div class="actions">
+             <a class="btn btn-dynamic" href="quiz.html" onclick="localStorage.setItem('selectedCourse', 'Medical Sociology'); localStorage.removeItem('isShuffled')">Start</a>
+           </div>
+         </div>
+         <div class="card course-card">
+           <div class="title">Computing Fundamentals</div>
+           <div class="actions">
+             <a class="btn btn-dynamic" href="quiz.html" onclick="localStorage.setItem('selectedCourse', 'Computing Fundamentals'); localStorage.removeItem('isShuffled')">Start</a>
+           </div>
+         </div>
+         <div class="card course-card">
+           <div class="title">Primary Health Care</div>
+           <div class="actions">
+             <a class="btn btn-dynamic" href="quiz.html" onclick="localStorage.setItem('selectedCourse', 'Primary Health Care'); localStorage.removeItem('isShuffled')">Start</a>
+           </div>
+         </div>
+       </div>
+       <footer>
+         <p>© <span id="year">2025</span> Past Questions Portal. All rights reserved.</p>
+       </footer>
+     </div>
+     <a href="second-semester.html">Second Semester →</a>
+   </body>
+   </html>
+   ```

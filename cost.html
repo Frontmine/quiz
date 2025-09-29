@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Past Questions - Quiz</title>
+  <link rel="stylesheet" href="style.css">
+    <script defer src="questions.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand">Past Questions</a>
+        <nav class="nav">
+          <a class="nav-link" href="index.html">Home</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="quiz-head">
+      <div class="quiz-meta">
+        <h2 id="courseTitle">Course</h2>
+        <div class="meta-row">
+          <span>Type: <span id="typeLabel">All</span></span>
+          <span>Page: <span id="pageNum">1</span></span>
+          <span>Answered: <span id="answeredCount">0</span></span>
+        </div>
+      </div>
+      <div class="score-box">
+        <div class="score-line">
+          <span>Score</span>
+          <span id="score">0</span>
+        </div>
+        <div class="score-line small">
+          <span>Pending review</span>
+          <span id="pendingCount">0</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="questionsWrap">Loading questions...</div>
+    
+<div id="payment-container">
+  <h3>Unlock Full Quiz</h3>
+  <input type="email" id="userEmail" placeholder="Enter your email" required>
+  <input type="text" id="userName" placeholder="Enter your name" required>
+  <button onclick="PQPay.initiate()">Pay Now</button>
+</div>
+
+    <div class="actions">
+      <button class="btn btn-dynamic" id="btnSubmitPage">Submit This Page</button>
+      <div class="nav-controls">
+        <button class="btn btn-outline" id="btnPrev">Previous</button>
+        <button class="btn btn-outline" id="btnNext">Next</button>
+        <button class="btn btn-dynamic" id="btnFinish">Finish Quiz</button>
+        <a class="btn btn-link" href="index.html">Go Home</a>
+      </div>
+    </div>
+
+    <div class="card hidden" id="finalWrap">
+      <h2>Final Results</h2>
+      <p id="finalScore">0 correct out of 0 auto-scored questions.</p>
+      <a class="btn btn-link" href="index.html">Back to Home</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      &copy; <span id="year"></span> Past Questions.
+    </div>
+  </footer>
+
+
+  <!-- Scripts -->
+  <script src="https://checkout.flutterwave.com/v3.js"></script>
+  <script src="pay.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+```
